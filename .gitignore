@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual env
+venv/
+env/
+.venv/
+.env
+
+# Django
+*.log
+db.sqlite3
+media/
+staticfiles/
+local_settings.py
+
+# Environment and secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Excel data (optional: uncomment if you don't want to commit sample data)
+# customer_data.xlsx
+# loan_data.xlsx

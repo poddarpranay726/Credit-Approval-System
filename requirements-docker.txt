@@ -1,0 +1,17 @@
+# Minimal deps for credit_system in Docker (Linux, Python 3.11)
+Django>=4.2,<6.1
+djangorestframework>=3.14
+psycopg2-binary>=2.9
+pandas>=2.0
+openpyxl>=3.1
+celery[redis]>=5.3
+redis>=5.0
+kombu>=5.3
+vine>=5.0
+click>=8.0
+billiard>=4.2
+python-dateutil>=2.8
+pytz>=2024.1
+tzdata>=2024.1
+asgiref>=3.7
+sqlparse>=0.4
